@@ -31,6 +31,7 @@ AI 코딩 도구(Claude Code, OpenAI Codex, Google Jules, Cursor 등)와 효과�
 | [Claude Code 치트시트 (HTML)](https://claude-code-expert.github.io/example/guide/claude-code-cheatsheet-ko.html) | v2.1.91 — 키보드 단축키, 슬래시 명령어, 설정, MCP, 권한 모드 전체 정리 (검증 배지 포함 인터랙티브 버전, v2.1.91 스냅샷) |
 | [`claude-code-cheatsheet-ko.md`](guide/claude-code-cheatsheet-ko.md) | 위와 동일 내용의 Markdown 버전 |
 | [미공개 예정 기능 분석 (HTML)](https://claude-code-expert.github.io/example/guide/claude-code-unshipped.html) | npm 소스 유출(2026-03-31) 시점 기준 미출시 기능 분석 (인터랙티브 버전 — 이후 일부 기능 정식 출시됨) |
+| [ReMynd](https://remyndai.com) | Mac과 AI 에이전트를 위한 로컬 포토그래픽 메모리. |
 | [`claude-code-unshipped.md`](guide/claude-code-unshipped.md) | 위와 동일 내용의 Markdown 버전 |
 
 ## HTML 렌더링 문서
